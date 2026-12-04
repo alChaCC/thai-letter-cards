@@ -7,6 +7,7 @@ window.THAI_DATA = {
   consonants: [
     { ch: "ก", name: "ไก่", roman: "gài", meaning: "雞", say: "g", zh: "ㄍ", emoji: "🐔", cls: "中",
       status: "熟3", due: "12-07", first: "11-06",
+      fin: { sound: "k", words: "ปาก bpàak、มาก mâak", tip: "嘴根關起來就停，不吐氣" },
       cue: "雞嘴小尖角在左上、沒有圈 = ก g（ㄍ）。放字尾也唸 k。" },
     { ch: "ข", name: "ไข่", roman: "khài", meaning: "蛋", say: "kh", zh: "ㄎ", emoji: "🥚", cls: "高",
       status: "熟3", due: "12-07", first: "11-11",
@@ -16,24 +17,30 @@ window.THAI_DATA = {
       cue: "先找圈：圈在左上角露在外面 = ค kh；圈縮進字裡面 = ด d。" },
     { ch: "ด", name: "เด็ก", roman: "dèk", meaning: "小孩", say: "d", zh: "ㄉ", emoji: "🧒", cls: "中",
       status: "熟1", due: "12-07", first: "10-29",
+      fin: { sound: "t", words: "บาด bàat、มีด mîit", tip: "舌尖頂上牙齦就停，不吐氣" },
       cue: "頭頂平平的，圈往肚子裡捲 = ด d。放字尾唸 t（บาด = bàat）。" },
     { ch: "ต", name: "เต่า", roman: "dtào", meaning: "烏龜", say: "dt", zh: "ㄉ", emoji: "🐢", cls: "中",
       status: "熟2", due: "12-07", first: "11-18",
+      fin: { sound: "t", words: "ปิด bpit、ติด dtìt", tip: "跟字尾 ด 聽起來一樣" },
       cue: "頭頂有凹口 = ต dt（ㄉ）；頭頂沒凹口就是 ด。字尾唸 t。" },
     { ch: "ท", name: "ทหาร", roman: "thá-hǎan", meaning: "士兵", say: "th", zh: "ㄊ", emoji: "🪖", cls: "低",
       status: "熟3", due: "12-14", first: "10-31",
+      fin: { sound: "t", words: "บาท bàat（跟 บาด 同音）", tip: "跟字尾 ด／ต 聽起來一樣" },
       cue: "左上角有一個小圈 = ท th（ㄊ）。沒有圈、頂端開口的是 น。" },
     { ch: "น", name: "หนู", roman: "nǔu", meaning: "老鼠", say: "n", zh: "ㄋ", emoji: "🐭", cls: "低",
       status: "熟2", due: "12-11", first: "11-02",
+      fin: { sound: "n", words: "นาน naan、ทาน thaan", tip: "鼻音：舌頭頂上去，從鼻子出聲" },
       cue: "拱門 ∩、頂端封住、右下有尾巴 = น n。字尾也唸 n（นาม naam）。" },
     { ch: "บ", name: "ใบไม้", roman: "bai-máai", meaning: "葉子", say: "b", zh: "ㄅ", emoji: "🍃", cls: "中",
       status: "學習中", due: "下一輪", first: "11-11", clean: "1 天（12-04）",
+      fin: { sound: "p", words: "ดาบ daap、คาบ khâap", tip: "雙唇閉起來就停，不吐氣" },
       cue: "沒天線 = บ b；有天線 = ป bp。字尾 บ 唸 p，雙唇閉起來就停（ดาบ daap）。" },
     { ch: "ป", name: "ปลา", roman: "bplaa", meaning: "魚", say: "bp", zh: "ㄅ", emoji: "🐟", cls: "中",
       status: "熟3", due: "12-10", first: "10-30",
       cue: "右邊有一根長天線 = ป bp（ㄅ）；沒天線就是 บ。" },
     { ch: "ม", name: "ม้า", roman: "máa", meaning: "馬", say: "m", zh: "ㄇ", emoji: "🐴", cls: "低",
       status: "熟2", due: "12-11", first: "10-29",
+      fin: { sound: "m", words: "ตาม dtaam、นาม naam", tip: "鼻音：雙唇閉著，從鼻子出聲" },
       cue: "杯子：頂端開口像 U、兩個杯耳。字尾也唸 m（ตาม dtaam）。頂端封住的 ∩ 是 น。" }
   ],
 
@@ -65,5 +72,14 @@ window.THAI_DATA = {
     { ch: "โ", roman: "o（長 oo）", zh: "ㄛ", side: "子音左邊",
       status: "學習中", due: "下一輪", first: "12-04", clean: "0 天（今天新學）",
       cue: "寫在子音左邊，先唸 o 再唸子音。後面沒有 ะ 就是長 oo（โต dtoo、โค khoo）。" }
+  ],
+
+  // 字尾收法總表（子音在音節尾巴時唸什麼）
+  finals: [
+    { sound: "k", letters: "ก",      words: "ปาก bpàak、มาก mâak",              tip: "嘴根關起來就停，不吐氣" },
+    { sound: "t", letters: "ด ต ท",  words: "บาด = บาท bàat、ปิด bpit、มีด mîit", tip: "舌尖頂上牙齦就停。字尾 ด／ต／ท 聽起來一模一樣" },
+    { sound: "p", letters: "บ ป",    words: "ดาบ daap、คาบ khâap",               tip: "雙唇閉起來就停，不吐氣" },
+    { sound: "n", letters: "น",      words: "นาน naan、ทาน thaan",                tip: "鼻音。舌頭位置跟 t 一樣，但從鼻子出聲" },
+    { sound: "m", letters: "ม",      words: "ตาม dtaam、นาม naam",                tip: "鼻音。雙唇位置跟 p 一樣，但從鼻子出聲" }
   ]
 };

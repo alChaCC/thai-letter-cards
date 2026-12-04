@@ -42,7 +42,16 @@
   .say{font-size:14px}
   .say b{color:var(--accent);font-size:17px;font-family:"Noto Sans Thai","Thonburi",serif}
   .cue{background:var(--card2);border-radius:9px;padding:10px 12px;font-size:13px;color:#e3d9cc;flex:1}
+  .fin{border:1px dashed var(--accent);border-radius:9px;padding:7px 10px;font-size:13px}
+  .fin b{color:var(--accent);font-size:16px}
+  .fin .w{color:var(--muted);font-size:12px;display:block}
   .due{font-size:12px;color:var(--muted)}
+  .fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+  .fcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .fcard .h{font-size:26px;color:var(--accent);font-weight:700;font-family:"Noto Sans Thai","Thonburi",serif}
+  .fcard .l{font-family:"Noto Sans Thai","Thonburi",serif;font-size:20px;margin:2px 0 8px}
+  .fcard .e{font-size:13px;color:#e3d9cc;font-family:"Noto Sans Thai","Thonburi",serif}
+  .fcard .t{font-size:12px;color:var(--muted);margin-top:8px}
   footer{color:var(--muted);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
   .hidden{display:none}
 </style>
@@ -64,6 +73,10 @@
   <h2>子音</h2>
   <div class="note">顯示的是已經學過、已經在練的字母。</div>
   <div class="grid" id="cons"></div>
+
+  <h2>字尾怎麼收</h2>
+  <div class="note">子音跑到音節尾巴時，聲音會變。k／t／p 是「收住、不吐氣」；n／m 是鼻音。</div>
+  <div class="fgrid" id="fins"></div>
 
   <h2>母音</h2>
   <div class="note">母音沒有官方的代表字，下面是你練習時的提示。</div>
@@ -114,6 +127,7 @@ function card(x, isVowel){
          <div class="meaning">${x.meaning}</div>`}
     <div class="say">唸 <b>${x.roman}</b>${x.zh ? " ≈ " + x.zh : ""}</div>
     <div class="cue">${x.cue}</div>
+    ${x.fin ? `<div class="fin">字尾唸 <b>-${x.fin.sound}</b>　<span style="font-size:12px;color:var(--muted)">${x.fin.tip}</span><span class="w">${x.fin.words}</span></div>` : ""}
     <div class="due">下次複習：${x.due || "—"}　第一次學：${x.first || "—"}${x.clean ? "　乾淨天數：" + x.clean : ""}</div>
   `;
   return el;
@@ -127,6 +141,16 @@ function render(){
   D.consonants.forEach(x => c.appendChild(card(x, false)));
   const v = document.getElementById("vows"); v.innerHTML = "";
   D.vowels.forEach(x => v.appendChild(card(x, true)));
+  const f = document.getElementById("fins"); f.innerHTML = "";
+  (D.finals || []).forEach(x => {
+    const el = document.createElement("div");
+    el.className = "fcard";
+    el.innerHTML = `<div class="h">-${x.sound}</div>
+      <div class="l">${x.letters}</div>
+      <div class="e">${x.words}</div>
+      <div class="t">${x.tip}</div>`;
+    f.appendChild(el);
+  });
   document.querySelectorAll(".grid").forEach(g => {
     g.style.display = [...g.children].some(el => !el.classList.contains("hidden")) ? "" : "none";
     const h = g.previousElementSibling;
