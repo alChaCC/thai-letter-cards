@@ -85,6 +85,28 @@ window.THAI_DATA = {
       cue: "本身不出聲，只是把那一個母音變短：เป็น bpen、เล็ก lék。看到它就代表「短音」。" }
   ],
 
+  // 常見字（sight words）＝ 整字認讀，不拆字母。標籤：✅ 字母全學過／🔒 含未學字母或聲調符號
+  words: [
+    { ch: "ไม่", roman: "mâi", meaning: "不", tag: "🔒",
+      status: "學習中", due: "下一輪", first: "—", clean: "0 天",
+      cue: "最高頻的否定字。上面那一撇是聲調符號，先整字記形狀＋聲音，不驗算聲調。" },
+    { ch: "มี", roman: "mii", meaning: "有", tag: "✅",
+      status: "學習中", due: "下一輪", first: "—", clean: "0 天",
+      cue: "ม + ี（頭上）= mii。字很短，看到 ี 就拉長。" },
+    { ch: "มาก", roman: "mâak", meaning: "很", tag: "✅",
+      status: "學習中", due: "下一輪", first: "—", clean: "0 天",
+      cue: "ม + า + ก，字尾 ก 收 k：mâak。放在形容詞後面＝「很」。" },
+    { ch: "ไป", roman: "bpai", meaning: "去", tag: "✅",
+      status: "學習中", due: "下一輪", first: "—", clean: "0 天",
+      cue: "ไ 在左邊先唸 ai，ป 有天線 = bp：bpai。跟 ใบ bai 只差開頭。" },
+    { ch: "กิน", roman: "gin", meaning: "吃", tag: "✅",
+      status: "學習中", due: "下一輪", first: "—", clean: "0 天",
+      cue: "ก + ิ（短 i）+ น：gin。" },
+    { ch: "โมง", roman: "moong", meaning: "點鐘（白天）", tag: "✅",
+      status: "學習中", due: "下一輪", first: "—", clean: "0 天",
+      cue: "โ 在左邊先唸 o，字尾 ง ＝ ㄥ：moong。บ่าย สาม โมง＝下午三點。" }
+  ],
+
   // 字尾收法總表（子音在音節尾巴時唸什麼）
   finals: [
     { sound: "k", letters: "ก",      words: "ปาก bpàak、มาก mâak",              tip: "嘴根關起來就停，不吐氣" },

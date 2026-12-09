@@ -35,6 +35,8 @@
   .cls{color:var(--muted)}
   .big{display:flex;align-items:center;gap:12px}
   .glyph{font-size:56px;line-height:1.1;font-family:"Noto Sans Thai","Thonburi",serif}
+  .card.wcard .glyph{font-size:34px}
+  .tag{font-size:12px;color:var(--muted)}
   .emoji{font-size:30px}
   .name{font-family:"Noto Sans Thai","Thonburi",serif;font-size:15px}
   .name b{color:var(--accent);font-weight:600}
@@ -81,6 +83,10 @@
   <h2>母音</h2>
   <div class="note">母音沒有官方的代表字，下面是你練習時的提示。</div>
   <div class="grid" id="vows"></div>
+
+  <h2>常見字</h2>
+  <div class="note">不看羅馬音，整字看一眼就唸出來。✅ = 字母全學過，可以拼；🔒 = 含還沒學的字母或聲調符號，先整字認。</div>
+  <div class="grid" id="words"></div>
 
   <footer>
     <div>圓的是 emoji，不是課本插圖。標了「≈」的是沒有剛好的 emoji。</div>
@@ -133,6 +139,24 @@ function card(x, isVowel){
   return el;
 }
 
+function wordCard(x){
+  const lv = IDX[x.status] || 0;
+  const el = document.createElement("div");
+  el.className = "card wcard" + (filter !== "全部" && x.status !== filter ? " hidden" : "");
+  el.innerHTML = `
+    <div class="top">
+      <span class="status s${lv}">${x.status}</span>
+      <span class="cls">常見字 ${x.tag || ""}</span>
+    </div>
+    <div class="big"><div class="glyph">${x.ch}</div></div>
+    <div class="name"><b>${x.roman}</b></div>
+    <div class="meaning">${x.meaning}</div>
+    <div class="cue">${x.cue || ""}</div>
+    <div class="due">下次複習：${x.due || "—"}　第一次認：${x.first || "—"}${x.clean ? "　乾淨天數：" + x.clean : ""}</div>
+  `;
+  return el;
+}
+
 function render(){
   document.querySelectorAll("#filters .chip").forEach((b, i) => {
     b.className = "chip" + (LEVELS[i] === filter ? " on" : "");
@@ -141,6 +165,8 @@ function render(){
   D.consonants.forEach(x => c.appendChild(card(x, false)));
   const v = document.getElementById("vows"); v.innerHTML = "";
   D.vowels.forEach(x => v.appendChild(card(x, true)));
+  const w = document.getElementById("words");
+  if (w) { w.innerHTML = ""; (D.words || []).forEach(x => w.appendChild(wordCard(x))); }
   const f = document.getElementById("fins"); f.innerHTML = "";
   (D.finals || []).forEach(x => {
     const el = document.createElement("div");
