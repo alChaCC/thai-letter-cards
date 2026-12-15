@@ -32,7 +32,7 @@ window.THAI_DATA = {
       fin: { sound: "n", words: "นาน naan、ทาน thaan", tip: "鼻音：舌頭頂上去，從鼻子出聲" },
       cue: "拱門 ∩、頂端封住、右下有尾巴 = น n。字尾也唸 n（นาม naam）。" },
     { ch: "บ", name: "ใบไม้", roman: "bai-máai", meaning: "葉子", say: "b", zh: "ㄅ", emoji: "🍃", cls: "中",
-      status: "學習中", due: "下一輪", first: "11-11", clean: "0 天（12-15 掉回：ใบ → pai）",
+      status: "學習中", due: "下一輪", first: "11-11", clean: "0 天（12-15 掉回：ใบ → pai；補考 ใบ → bai、โบ → boo ✅）",
       fin: { sound: "p", words: "ดาบ daap、คาบ khâap", tip: "雙唇閉起來就停，不吐氣" },
       cue: "沒天線 = บ b；有天線 = ป bp。⚠️ 左邊母音（เ แ โ ใ ไ）只是「先唸的音」，子音還是字首：ใบ = bai、โบ = boo、ไป = bpai。只有真的有字尾時 บ 才唸 p（ดาบ daap）。" },
     { ch: "ป", name: "ปลา", roman: "bplaa", meaning: "魚", say: "bp", zh: "ㄅ", emoji: "🐟", cls: "中",
