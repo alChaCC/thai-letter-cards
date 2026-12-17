@@ -1,7 +1,7 @@
 // 泰文字母圖卡 — 唯一資料來源（source of truth）
 // 狀態只改這裡，index.html 會自動顯示。練習追蹤表的說明仍放在 skill 檔裡。
 window.THAI_DATA = {
-  trackedOn: "2026-12-15",
+  trackedOn: "2026-12-17",
   step: "步驟 1–9",
 
   consonants: [
@@ -16,7 +16,7 @@ window.THAI_DATA = {
       status: "熟3", due: "12-29", first: "11-18",
       cue: "先找圈：圈在左上角露在外面 = ค kh；圈縮進字裡面 = ด d。" },
     { ch: "ด", name: "เด็ก", roman: "dèk", meaning: "小孩", say: "d", zh: "ㄉ", emoji: "🧒", cls: "中",
-      status: "學習中", due: "下一輪", first: "10-29", clean: "0 天（12-15 掉回：ดี → dtii）",
+      status: "學習中", due: "下一輪", first: "10-29", clean: "1 天（12-17）",
       fin: { sound: "t", words: "บาด bàat、มีด mîit", tip: "舌尖頂上牙齦就停，不吐氣" },
       cue: "頭頂平平的，圈往肚子裡捲 = ด d。放字尾唸 t（บาด = bàat）。" },
     { ch: "ต", name: "เต่า", roman: "dtào", meaning: "烏龜", say: "dt", zh: "ㄉ", emoji: "🐢", cls: "中",
@@ -32,7 +32,7 @@ window.THAI_DATA = {
       fin: { sound: "n", words: "นาน naan、ทาน thaan", tip: "鼻音：舌頭頂上去，從鼻子出聲" },
       cue: "拱門 ∩、頂端封住、右下有尾巴 = น n。字尾也唸 n（นาม naam）。" },
     { ch: "บ", name: "ใบไม้", roman: "bai-máai", meaning: "葉子", say: "b", zh: "ㄅ", emoji: "🍃", cls: "中",
-      status: "學習中", due: "下一輪", first: "11-11", clean: "0 天（12-15 掉回：ใบ → pai；補考 ใบ → bai、โบ → boo ✅）",
+      status: "學習中", due: "下一輪", first: "11-11", clean: "1 天（12-17）",
       fin: { sound: "p", words: "ดาบ daap、คาบ khâap", tip: "雙唇閉起來就停，不吐氣" },
       cue: "沒天線 = บ b；有天線 = ป bp。⚠️ 左邊母音（เ แ โ ใ ไ）只是「先唸的音」，子音還是字首：ใบ = bai、โบ = boo、ไป = bpai。只有真的有字尾時 บ 才唸 p（ดาบ daap）。" },
     { ch: "ป", name: "ปลา", roman: "bplaa", meaning: "魚", say: "bp", zh: "ㄅ", emoji: "🐟", cls: "中",
@@ -43,11 +43,11 @@ window.THAI_DATA = {
       fin: { sound: "m", words: "ตาม dtaam、นาม naam", tip: "鼻音：雙唇閉著，從鼻子出聲" },
       cue: "杯子：頂端開口像 U、兩個杯耳。字尾也唸 m（ตาม dtaam）。頂端封住的 ∩ 是 น。" },
     { ch: "ง", name: "งู", roman: "nguu", meaning: "蛇", say: "ng", zh: "「ㄥ」的鼻音", emoji: "🐍", cls: "低",
-      status: "學習中", due: "下一輪", first: "12-09", clean: "1 天（12-15）",
+      status: "熟1", due: "12-20", first: "12-09", clean: "2 天（12-15, 12-17）",
       fin: { sound: "ng", words: "โมง moong、สอง sǎawng", tip: "跟字首一樣是鼻音，舌根放著不動" },
       cue: "字首 ng：像「嗯」後面直接接母音（งาน ngaan）。字尾＝「ㄥ」，像「東」的尾（โมง moong）。" },
     { ch: "พ", name: "พาน", roman: "phaan", meaning: "托盤", say: "ph", zh: "ㄆ（吐氣）", emoji: "🍽️", cls: "低",
-      status: "學習中", due: "下一輪", first: "12-09", clean: "1 天（12-15）",
+      status: "熟1", due: "12-20", first: "12-09", clean: "2 天（12-15, 12-17）",
       cue: "ph 家族（พ ภ ผ，母頁面 B 區）聲音一樣＝ㄆ吐氣；對照 บ b（ㄅ不吐氣）、ป bp（ㄅ）。พ 有一根往下的尾巴。" }
   ],
 
@@ -56,7 +56,7 @@ window.THAI_DATA = {
       status: "熟3", due: "12-22", first: "10-29",
       cue: "一根直直的長柱 = 長 aa。" },
     { ch: "ี", roman: "ii", side: "子音頭上",
-      status: "學習中", due: "下一輪", first: "10-29", clean: "0 天（12-15 掉回：ตี → dtai；補考 มี → mii ✅）",
+      status: "學習中", due: "下一輪", first: "10-29", clean: "1 天（12-17）",
       cue: "小弧右端有一小筆翹起來 = 長 ii（ตีน dtiin）。⚠️ 頭上 ี = ii、左邊 ไ = ai：ตี dtii ≠ ไต dtai。看到翹尾巴就拉長 ii。" },
     { ch: "ิ", roman: "i（短）", side: "子音頭上",
       status: "熟3", due: "12-17", first: "11-16",
@@ -71,8 +71,8 @@ window.THAI_DATA = {
       status: "熟3", due: "12-21", first: "11-06",
       cue: "圓圓的身體像臉盆 = aaw。ข + อ + บ = khaawp。" },
     { ch: "เ", roman: "e", zh: "ㄝ", side: "子音左邊",
-      status: "學習中", due: "下一輪", first: "12-04", clean: "0 天（12-15 掉回：เ → ae）",
-      cue: "左邊只有三種聲音：e／ae／o，沒有 ii。เ 一根柱子 = e（嘴巴扁，「欸」）。เ + า 一起出現時唸 ao（เขา khǎo）。" },
+      status: "學習中", due: "下一輪", first: "12-04", clean: "0 天（12-15、12-17 都讀成 ae）",
+      cue: "⚠️ 數柱子：一根柱子 เ = e（嘴巴扁）→ เป็น bpen；兩根柱子 แ = ae（嘴巴張大）→ แพง phaaeng。左邊只有 e／ae／o 三種聲音，沒有 ii。เ 後面接 า 才讀 ao（เขา khǎo）。" },
 
     { ch: "แ", roman: "ae", zh: "ㄝ（張大嘴）", side: "子音左邊",
       status: "熟2", due: "12-22", first: "12-04", clean: "3 天（12-08, 12-09, 12-15）",
@@ -97,14 +97,17 @@ window.THAI_DATA = {
       status: "學習中", due: "下一輪", first: "—", clean: "0 天",
       cue: "ม + า + ก，字尾 ก 收 k：mâak。放在形容詞後面＝「很」。" },
     { ch: "ไป", roman: "bpai", meaning: "去", tag: "✅",
-      status: "學習中", due: "下一輪", first: "—", clean: "0 天",
+      status: "學習中", due: "下一輪", first: "—", clean: "1 天（12-17）",
       cue: "ไ 在左邊先唸 ai，ป 有天線 = bp：bpai。跟 ใบ bai 只差開頭。" },
     { ch: "กิน", roman: "gin", meaning: "吃", tag: "✅",
       status: "學習中", due: "下一輪", first: "—", clean: "0 天",
       cue: "ก + ิ（短 i）+ น：gin。" },
     { ch: "โมง", roman: "moong", meaning: "點鐘（白天）", tag: "✅",
-      status: "學習中", due: "下一輪", first: "—", clean: "0 天",
-      cue: "โ 在左邊先唸 o，字尾 ง ＝ ㄥ：moong。บ่าย สาม โมง＝下午三點。" }
+      status: "學習中", due: "下一輪", first: "—", clean: "1 天（12-17）",
+      cue: "โ 在左邊先唸 o，字尾 ง ＝ ㄥ：moong。บ่าย สาม โมง＝下午三點。" },
+    { ch: "ทุ่ม", roman: "thûm", meaning: "晚上 7 點起算的「點」", tag: "🔒",
+      status: "學習中", due: "下一輪", first: "12-17", clean: "0 天",
+      cue: "晚上 7 點以後改用 ทุ่ม 數：1 ทุ่ม = 19:00、2 ทุ่ม = 20:00、4 ทุ่ม = 22:00。傍晚 6 點以前用 โมงเย็น。" }
   ],
 
   // 字尾收法總表（子音在音節尾巴時唸什麼）
