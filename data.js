@@ -59,7 +59,7 @@ window.THAI_DATA = {
       status: "學習中", due: "下一輪", first: "10-29", clean: "1 天（12-17）",
       cue: "小弧右端有一小筆翹起來 = 長 ii（ตีน dtiin）。⚠️ 頭上 ี = ii、左邊 ไ = ai：ตี dtii ≠ ไต dtai。看到翹尾巴就拉長 ii。" },
     { ch: "ิ", roman: "i（短）", side: "子音頭上",
-      status: "熟3", due: "12-17", first: "11-16",
+      status: "熟3", due: "12-31", first: "11-16",
       cue: "小弧、沒有尾巴 = 短 i（ดิน din）。有尾巴才拉長。" },
     { ch: "ไ", roman: "ai", zh: "ㄞ", side: "子音左邊",
       status: "熟3", due: "12-22", first: "10-29",
@@ -81,7 +81,7 @@ window.THAI_DATA = {
       status: "熟2", due: "12-22", first: "12-04", clean: "3 天（12-08, 12-09, 12-15）",
       cue: "字母本身就是一個圓圈 → 嘴巴圓成圈 = o（โต dtoo、โค khoo）。後面沒有 ะ 就是長 oo。" },
     { ch: "◌็", roman: "短母音記號", zh: "不出聲", side: "子音上方（不發音）",
-      status: "學習中", due: "下一輪", first: "12-09", clean: "0 天（今天新學）",
+      status: "學習中", due: "下一輪", first: "12-09", clean: "0 天（12-09 新學，還沒單獨測）",
       cue: "本身不出聲，只是把那一個母音變短：เป็น bpen、เล็ก lék。看到它就代表「短音」。" }
   ],
 
