@@ -71,7 +71,7 @@ window.THAI_DATA = {
       status: "熟3", due: "12-21", first: "11-06",
       cue: "圓圓的身體像臉盆 = aaw。ข + อ + บ = khaawp。" },
     { ch: "เ", roman: "e", zh: "ㄝ", side: "子音左邊",
-      status: "學習中", due: "下一輪", first: "12-04", clean: "0 天（12-15、12-17 都讀成 ae）",
+      status: "學習中", due: "下一輪", first: "12-04", clean: "0 天（12-15、12-17 讀成 ae；同輪補考 เ → e、เป็น → bpen 都對）",
       cue: "⚠️ 數柱子：一根柱子 เ = e（嘴巴扁）→ เป็น bpen；兩根柱子 แ = ae（嘴巴張大）→ แพง phaaeng。左邊只有 e／ae／o 三種聲音，沒有 ii。เ 後面接 า 才讀 ao（เขา khǎo）。" },
 
     { ch: "แ", roman: "ae", zh: "ㄝ（張大嘴）", side: "子音左邊",
